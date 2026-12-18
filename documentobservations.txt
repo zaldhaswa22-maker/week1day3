@@ -1,0 +1,5 @@
+1. Dataset size: The dataset contains 10 rows and 9 columns.
+2. Missing values: There are no missing values.
+3. Data types: The dataset contains 5 numeric columns namely rating,verified_purchase,helpful_votes,review_length_chars,contains_image and 4 categorical columns namely category,review_id,product_id,sentiment.
+4. Duplicates: There are 0 duplicate records.
+5. Correlation: The Correlation heatmap showed relation between numerical columns.
