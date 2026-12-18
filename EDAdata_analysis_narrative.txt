@@ -1,0 +1,11 @@
+# Exploratory Data Analysis (EDA) Narrative
+
+The Exploratory Data Analysis was performed on the product reviews dataset using Python. Pandas was used to load and examine the data, while NumPy helped identify numerical columns. Scikit-Learn was used for basic missing-value handling.
+
+The dataset contains 10 rows and 9 columns. The `describe()` function provided statistical details such as mean, standard deviation, minimum and maximum values. The `info()` function helped understand the data types and non-null values.
+
+The missing-value analysis showed that there were no missing values. The dataset does not contain any duplicate records. The distribution graphs helped understand the spread of numerical values. The correlation heatmap showed realation between numerical columns. The category count graph identified the most frequent category as electronics and beauty.
+
+Some suspicious points observed were there were no missing values and no duplicate record which might lead to inconsistencies. Missing values, duplicate records and incorrect data types need attention before further analysis. Numerical missing values can be handled using mean or median imputation, depending on the distribution. Duplicate records should be checked before removal.
+
+Overall, EDA helped understand the dataset, identify data-quality problems and discover patterns. These findings will help prepare reliable data for future machine-learning tasks and improve the quality of further analysis.
