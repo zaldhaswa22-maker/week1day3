@@ -1,0 +1,12 @@
+
+category,review_id,product_id,rating,verified_purchase,helpful_votes,review_length_chars,contains_image,sentiment
+Electronics,REV001,P101,5,1,12,120,1,positive
+Beauty,REV002,P102,4,1,8,90,0,positive
+Books,REV003,P103,3,0,4,75,0,neutral
+Electronics,REV004,P101,2,1,2,150,1,negative
+Fashion,REV005,P104,5,1,15,110,0,positive
+Beauty,REV006,P102,4,0,6,85,1,positive
+Books,REV007,P103,2,1,3,95,0,negative
+Fashion,REV008,P104,3,0,5,100,0,neutral
+Electronics,REV009,P105,5,1,20,130,1,positive
+Beauty,REV010,P106,1,0,1,60,0,negative

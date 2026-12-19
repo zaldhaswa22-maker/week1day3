@@ -1,28 +1,37 @@
 
-import numpy as np
 import pandas as pd
-import sklearn
+import matplotlib.pyplot as plt
+import seaborn as sns
 
-df = pd.read_csv("data.csv")
+# Load dataset
+df = pd.read_csv("aiml_product_reviews.csv")
 
-print(df.head())
-print(df.shape)
-print(df.dtypes)
+# Basic analysis
+print(df.describe())
+df.info()
 print(df.isnull().sum())
 
-df = df.drop_duplicates()
-df = df.fillna(df.median(numeric_only=True))
-df = df.fillna("Unknown")
+# Five observations
+print("Rows and columns:", df.shape)
+print("Duplicates:", df.duplicated().sum())
+print("Missing values:", df.isnull().sum().sum())
+print("Numeric columns:", df.select_dtypes("number").columns.tolist())
+print("Categorical columns:", df.select_dtypes("object").columns.tolist())
 
-print("\nCleaned Data:")
-print(df)
+# Numeric distributions
+df.hist(figsize=(10, 8))
+plt.tight_layout()
+plt.show()
 
-print("\nAverage:")
-print(df.select_dtypes(include=np.number).mean())
+# Correlation heatmap
+sns.heatmap(df.select_dtypes("number").corr(),
+            annot=True, cmap="coolwarm")
+plt.show()
 
-df.to_csv("cleaned_data.csv", index=False)
+# Top 10 categories
+cols = df.select_dtypes("object").columns
+if len(cols) > 0:
+    df[cols[0]].value_counts().head(10).plot(kind="bar")
+    plt.show()
 
-assert df.isnull().sum().sum() == 0
-assert not df.duplicated().any()
-
-print("All tests passed!")
+print("EDA Completed!")
